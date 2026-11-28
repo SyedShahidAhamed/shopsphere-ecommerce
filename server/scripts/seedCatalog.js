@@ -3,9 +3,7 @@ import 'dotenv/config';
 import mongoose from 'mongoose';
 import Category from '../models/Category.js';
 import Product from '../models/Product.js';
- import { setServers } from 'node:dns';
-// // Use external DNS servers for MongoDB Atlas SRV lookup
-setServers(['8.8.8.8', '8.8.4.4']);
+ 
 const categories = [
   { name: 'Mobiles', description: 'Smartphones and mobile accessories' },
   { name: 'Laptops', description: 'Laptops for work, study and gaming' },
