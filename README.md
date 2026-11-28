@@ -1,4 +1,4 @@
-# ShopSphere — MERN Edition
+# ShopSphere — MERN Stack
 
 A MERN reimplementation of the supplied ShopSphere Spring Boot project. The supplied React storefront is retained and connected to the Express API; registration now includes email OTP verification.
 
